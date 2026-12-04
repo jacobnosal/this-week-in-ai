@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>This Week in AI</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+html {
+background: #f0f5ff;
+}
+body {
+font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+font-size: 15px;
+line-height: 1.7;
+color: #1f2937;
+background: #ffffff;
+max-width: 660px;
+margin: 32px auto;
+padding: 0;
+border-radius: 8px;
+box-shadow: 0 1px 4px rgba(0,0,0,0.08), 0 4px 20px rgba(0,0,0,0.05);
+hyphens: none;
+}
+
+h1 {
+background: #eff6ff;
+color: #1e3a8a;
+margin: 0;
+padding: 30px 32px 24px;
+font-size: 1.4em;
+font-weight: 700;
+letter-spacing: -0.01em;
+line-height: 1.3;
+border-top: 5px solid #3b82f6;
+border-bottom: 1px solid #dbeafe;
+}
+
+h1 + p {
+font-size: 0.8em;
+color: #6b7280;
+background: #f8faff;
+margin: 0;
+padding: 10px 32px 16px;
+line-height: 1.8;
+border-bottom: 1px solid #e5e7eb;
+}
+
+h2, p, ul, blockquote, table, hr {
+margin-left: 32px;
+margin-right: 32px;
+}
+
+h2 {
+font-size: 0.7em;
+font-weight: 800;
+text-transform: uppercase;
+letter-spacing: 0.13em;
+color: #1e40af;
+background: #eff6ff;
+padding: 7px 12px;
+margin-top: 2em;
+margin-bottom: 0.8em;
+border-left: 3px solid #3b82f6;
+border-radius: 0 4px 4px 0;
+}
+
+h2 + blockquote {
+background: #eff6ff;
+border-left: 3px solid #3b82f6;
+border-radius: 0 6px 6px 0;
+padding: 14px 18px;
+margin-top: 0;
+margin-bottom: 1.25em;
+color: #1e3a8a;
+}
+h2 + blockquote p {
+margin: 0;
+margin-left: 0;
+margin-right: 0;
+font-style: normal;
+line-height: 1.65;
+}
+
+blockquote {
+background: #f0fdf4;
+border-left: 3px solid #34d399;
+border-radius: 0 6px 6px 0;
+padding: 10px 16px;
+margin-top: 6px;
+margin-bottom: 1em;
+color: #064e3b;
+}
+blockquote p {
+margin: 0;
+margin-left: 0;
+margin-right: 0;
+font-style: normal;
+line-height: 1.55;
+}
+blockquote strong {
+color: #065f46;
+}
+
+p {
+margin-top: 0.6em;
+margin-bottom: 0.6em;
+}
+p > strong:first-child {
+color: #111827;
+}
+p > em:only-child {
+color: #9ca3af;
+font-size: 0.88em;
+}
+
+hr {
+background: transparent;
+border: none;
+border-top: 1px solid #eff6ff;
+margin-top: 1.5em;
+margin-bottom: 1.5em;
+}
+
+ul {
+padding-left: 1.25em;
+margin-top: 0.5em;
+margin-bottom: 0.75em;
+}
+li {
+margin: 0.35em 0;
+color: #374151;
+}
+
+a {
+color: #2563eb;
+text-decoration: none;
+}
+a:hover {
+text-decoration: underline;
+}
+
+table {
+border-collapse: collapse;
+width: calc(100% - 64px);
+font-size: 0.88em;
+margin-top: 0.75em;
+margin-bottom: 1.25em;
+display: table;
+}
+th {
+background: #1e40af;
+color: #ffffff;
+padding: 9px 13px;
+text-align: left;
+font-size: 0.84em;
+font-weight: 600;
+letter-spacing: 0.03em;
+}
+td {
+padding: 8px 13px;
+border-bottom: 1px solid #eff6ff;
+vertical-align: top;
+}
+tr:nth-child(even) td {
+background: #f8faff;
+}
+
+hr:last-of-type + p {
+font-size: 0.8em;
+color: #9ca3af;
+padding-bottom: 28px;
+}
+
+code {
+font-family: "SF Mono", "Fira Code", Consolas, monospace;
+font-size: 0.86em;
+background: #eff6ff;
+color: #1e40af;
+padding: 1px 5px;
+border-radius: 3px;
+}
+</style>
+</head>
+<body>
+<h1 id="this-week-in-ai-week-of-november-30-2026">This Week in AI — Week
+of November 30, 2026</h1>
+<p><em>ISO Week 2026-49 · Distributed to: Secure Digital Core, Accenture
+Security</em> <em>Prepared by: Jacob Nosal |
+jacob.nosal@accenture.com</em></p>
+<hr />
+<h2 id="at-a-glance">At a Glance</h2>
+<blockquote>
+<p>The week’s throughline was <strong>safety and control catching up
+with capability</strong>. <strong>Anthropic</strong> voluntarily delayed
+its latest frontier model by roughly six weeks, with Dario Amodei saying
+its misuse classifiers were “not yet at the standard that we believe
+more capable models require” — a rare case of a lab accepting a
+commercial <em>and</em> internal-deployment delay on safety grounds. At
+the same time, capable agentic models kept shipping:
+<strong>Amazon</strong> launched <strong>Ergo</strong>, a
+1.1-trillion-parameter open-weights model built for long-horizon/agentic
+work. On the control side, the <strong>EU AI Act</strong> hit its 2
+December content-marking deadline and switched on two new prohibitions,
+<strong>F5</strong> paid ~$700M for agent-security startup
+<strong>Zenity</strong>, and the <strong>US Congress</strong> moved to
+fold three chip-export bills into the must-pass defense authorization.
+For enterprise AI programs, the signal is clear: agentic capability is
+outrunning the guardrails, and both regulators and the security market
+are moving to close the gap.</p>
+</blockquote>
+<hr />
+<h2 id="model-releases-benchmarks">Model Releases &amp; Benchmarks</h2>
+<p><strong>[Amazon — Ergo, first open-weights frontier model (Dec 1, AWS
+re:Invent)]</strong> Amazon released <strong>Ergo</strong>, a
+1.1-trillion-parameter, text-only open-weights model it positions as a
+frontier model for long-horizon and agentic tasks, with agentic coding
+as the headline use case. Enterprises can download and self-host it or
+serve it via SGLang/vLLM; a high-speed mode on Amazon’s Trainium3SR
+chips (limited preview) is reportedly capable of up to ~2,200
+tokens/second. AWS <em>claims</em> it is the “best U.S. open-weights
+model for agentic coding,” but these are vendor-reported benchmarks with
+no independent verification yet, and the model card says a fuller safety
+evaluation is still forthcoming. (<a href="https://axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model">Axios</a>
+· <a href="https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips">VentureBeat</a>
+· <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a>)</p>
+<blockquote>
+<p><strong>💡 Why it matters</strong> — A hyperscaler shipping a
+trillion-parameter <em>open-weights</em> agentic model changes the
+build-vs-buy math for cost-sensitive enterprise workloads: teams can run
+it in their own VPC with no per-token API spend. Treat the “best
+open-weights for agentic coding” claim as unproven until
+SWE-bench/Terminal-Bench-style independent numbers land, and note the
+missing safety eval before any agentic deployment with tool
+authority.</p>
+</blockquote>
+<blockquote>
+<p><strong>Unverified rumor flagged for tracking</strong> — Aggregator
+trackers (e.g., <a href="https://llm-stats.com/llm-updates">llm-stats</a>) list additional
+frontier releases in the Nov–Dec window, including “Gemini 4” and
+“GPT-6.2” variants. <strong>No official lab announcement could be
+confirmed for any “Gemini 4” release</strong> — Google’s own blog
+currently confirms only <em>Gemini 3.5 Live Translate</em> (June 2026).
+Do not treat these tracker entries as fact; flagged here only so the
+team can watch for official confirmation.</p>
+</blockquote>
+<hr />
+<h2 id="safety-research">Safety &amp; Research</h2>
+<p><strong>[Anthropic — ~6-week delay of latest frontier model for
+safeguards (Nov 30)]</strong> In an essay posted Monday, <strong>Dario
+Amodei</strong> said Anthropic is delaying public release of its latest
+frontier model by roughly six more weeks so researchers can strengthen
+its protections, and that the company has also <strong>limited
+employee/internal use</strong> of the model while testing continues. The
+stated reason: the model’s misuse classifiers were “not yet at the
+standard that we believe more capable models require,” leaving it more
+likely to be misused (e.g., for hacking) or to take unauthorized
+actions. Amodei added that the delay could be extended “if we are not
+satisfied with our safety and security progress by January,” and that
+“our approach has led us to accept costly delays to both commercial
+release and internal deployment.” (<a href="https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/">CyberScoop</a>)</p>
+<blockquote>
+<p><strong>🛡️ Why it matters for SDC</strong> — This is a useful
+external data point for client conversations about AI governance
+maturity: a frontier lab publicly tying a <em>release gate</em> to
+classifier-readiness and misuse risk. It reinforces the “capability
+without matching safeguards is a liability” framing and supports
+recommending pre-deployment misuse/red-team gates for clients standing
+up their own agentic systems.</p>
+</blockquote>
+<p><strong>[Anthropic Alignment — Unsupervised neurons as safety
+classifiers (Nov 23)]</strong> An Anthropic Fellows/Alignment post
+reports that neurons selected <em>without</em> labels can act as safety
+classifiers, outperforming text search on 11 of 16 evaluation sets, and
+that neuron output vectors can be used to steer chatbot behaviors. (<a href="https://alignment.anthropic.com/2026/neuron-basis-applications/">Anthropic
+Alignment</a>)</p>
+<blockquote>
+<p><strong>💡 Why it matters</strong> — Interpretability-derived
+classifiers are inching toward practical safety tooling. Still early
+research, but worth tracking as a possible future input to model-level
+monitoring that enterprises could eventually consume rather than
+build.</p>
+</blockquote>
+<hr />
+<h2 id="policy-regulation">Policy &amp; Regulation</h2>
+<p><strong>[EU — AI Act 2 December 2026 milestone (content marking + new
+prohibitions)]</strong> Two changes took effect on <strong>2 December
+2026</strong>. First, the grace period under Article 50(2)/Article
+111(4) ended: providers of generative-AI systems already on the EU
+market <strong>before 2 August 2026</strong> must now mark their outputs
+in a <strong>machine-readable</strong> format detectable as
+AI-generated. Second, new <strong>Article 5 prohibitions</strong> apply,
+banning AI systems that generate or manipulate non-consensual
+intimate/sexual imagery of identifiable persons, and AI that generates
+child sexual abuse material. Both stem from the <strong>Digital Omnibus
+on AI — Regulation (EU) 2026/1744</strong> (in force 27 July 2026),
+which also pushed most high-risk duties back: Annex III systems (e.g.,
+credit scoring) to <strong>2 December 2027</strong> and AI embedded in
+Annex I products to <strong>2 August 2028</strong>. (<a href="https://www.elan1.ai/insights/regulation-watch/eu-ai-act-2-december-2026">elan1.ai</a>
+· <a href="https://ceadigilaw.org/en/blog/ai-act-new-prohibitions-and-content-marking-apply-from-today/">CEA
+DigiLaw</a>)</p>
+<blockquote>
+<p><strong>💡 Why it matters</strong> — This is the follow-through on
+the AI Omnibus timeline flagged back in the week 2026-22 edition — the
+first <em>hard</em> content-marking deadline has now arrived. Clients
+with generative features in the EU market pre-dating August 2026 should
+confirm machine-readable marking is live now; the high-risk reprieve to
+2027/2028 remains, but watermarking/marking obligations are enforceable
+today. <em>(Confirm specifics against the EUR-Lex official text with
+counsel.)</em></p>
+</blockquote>
+<p><strong>[US — Three chip-export bills pushed toward the FY2027
+NDAA]</strong> Congress is working to attach three AI chip-export
+measures — the <strong>AI OVERWATCH Act</strong>
+(oversight/monitoring/licensing of advanced-chip exports), the
+<strong>Chip Security Act</strong> (anti-smuggling tracking, traceback,
+supply-chain transparency), and the <strong>MATCH Act</strong> (aligning
+allied export controls on sensitive semiconductor equipment) — to the
+must-pass year-end <strong>National Defense Authorization Act</strong>.
+Senate Banking Chair <strong>Tim Scott (R-SC)</strong> is backing their
+inclusion, and Nvidia has reportedly eased its opposition. Final
+inclusion is <strong>not yet certain</strong>: some members are
+skeptical, and House Armed Services ranking member Adam Smith called
+combining the NDAA with the stopgap funding bill “too heavy a lift.” (<a href="https://www.banks.senate.gov/news/press-releases/banks-secures-ai-overwatch-act-in-senate-ndaa/">Senate
+Banking</a> · <a href="https://en.sedaily.com/world/2026/12/03/us-chip-trio-of-bills-faces-hurdles-in-congress">Seoul
+Economic Daily</a>)</p>
+<blockquote>
+<p><strong>💡 Why it matters</strong> — If the chip-security
+tracking/traceback provisions land, they add supply-chain-provenance
+obligations that ripple into AI-infrastructure procurement and vendor
+due diligence. Worth watching for clients with cross-border AI compute
+footprints.</p>
+</blockquote>
+<blockquote>
+<p><strong>REVIEW:</strong> Reporting of a late-November escalation
+between David Sacks and Dario Amodei over a federal compute-threshold
+(“10^25 FLOPs”) in draft AI legislation is <strong>single-source
+(CASRAI) and unconfirmed elsewhere</strong> — omitted from the body
+pending corroboration. The broader, well-documented Sacks–Anthropic
+regulatory tension dates to Oct 2025 (<a href="https://www.axios.com/2025/10/16/anthropic-david-sacks-ai-white-house">Axios</a>).
+Flag for Jacob: decide whether to track the compute-threshold debate as
+its own recurring item.</p>
+</blockquote>
+<hr />
+<h2 id="business-funding">Business &amp; Funding</h2>
+<p><strong>[F5 — Acquiring Zenity for ~$700M (agentic-AI security) (Dec
+4)]</strong> F5 agreed to acquire AI-agent-security firm
+<strong>Zenity</strong> for roughly <strong>$700M</strong> (potentially
+~$900M including retention equity, per Calcalist), funded with cash and
+a new term loan of up to $500M, with close expected in F5’s fiscal Q2
+2027. Zenity (Tel Aviv/New York, founded 2021 by former Unit 8200
+members Ben Kliger and Michael Bargury) sells a platform that learns
+each agent’s intended behavior and constrains its actions across SaaS,
+endpoint, and cloud. This is F5’s <strong>third AI-security acquisition
+since September 2025</strong> (after CalypsoAI, ~$180M, and SurePath AI,
+~$50M). F5 CEO François Locoh-Donou: “Agents now act with an employee’s
+authority, but having permission is not the same as having the right
+intent.” (<a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">SecurityWeek</a>)</p>
+<blockquote>
+<p><strong>🎯 Why it matters for Accenture</strong> — Agentic-AI
+security is consolidating into a named platform category, and
+infrastructure incumbents (F5 here) are buying their way in rather than
+building. Reinforces positioning AI-agent governance (intent,
+least-privilege, action-level control) as a first-class workstream in
+client security roadmaps — and signals a maturing vendor landscape SDC
+can map for clients.</p>
+</blockquote>
+<hr />
+<h2 id="enterprise-security-implications">Enterprise &amp; Security
+Implications</h2>
+<p><strong>[Agentic authority is outpacing agentic guardrails]</strong>
+Three of this week’s items point the same direction: Amazon shipping a
+trillion-parameter open-weights <em>agentic</em> model, Anthropic
+holding a model back because its <em>misuse controls</em> weren’t ready,
+and F5 paying $700M for <em>agent-intent governance</em>. The common
+risk is agents acting with employee-level authority but without
+employee-level judgment or accountability. Practical guidance for client
+conversations: enforce least-privilege on every agent tool/credential;
+separate “permission to act” from “intent to act” (approval gates,
+scoped tokens, human-in-the-loop for high-impact actions); and require
+pre-deployment misuse/red-team gates rather than post-hoc monitoring
+alone.</p>
+<blockquote>
+<p><strong>🛡️ Why it matters for SDC</strong> — This is a ready-made
+client talking point: the same capability that makes agentic AI valuable
+(autonomous, authorized action) is the attack surface. Pair it with the
+standing prompt-injection risk — indirect prompt injection is now
+documented operationally against production enterprise AI features and
+across multiple AI coding agents (<a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-indirect-prompt-injection-in-the-wild-2026/">CSA
+— indirect prompt injection in the wild</a> · <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-claude-code-github-action-prompt-injection/">CSA
+— AI coding-agent prompt injection</a>) — to argue for input
+sanitization at ingestion and strict tool-authority scoping before any
+agentic rollout.</p>
+</blockquote>
+<hr />
+<h2 id="what-to-watch-next-week">What to Watch Next Week</h2>
+<ul>
+<li>Whether the FY2027 NDAA advances with the three chip-export bills
+(AI OVERWATCH / Chip Security / MATCH) intact — and the final
+compute/remote-access thresholds.</li>
+<li>Anthropic’s <strong>January</strong> safety/security checkpoint on
+the delayed frontier model (release, further delay, or named
+model).</li>
+<li>First independent benchmarks of Amazon <strong>Ergo</strong>
+(agentic coding, SWE-bench/Terminal-Bench) vs. other open-weights models
+— and its promised fuller safety evaluation.</li>
+<li>EU AI Act enforcement posture now that the 2 December
+machine-readable marking deadline has passed; any first enforcement or
+supervisory-authority signals.</li>
+<li>Official confirmation (or not) of the frontier releases circulating
+on aggregator trackers (the unconfirmed “Gemini 4”/“GPT-6.2”
+entries).</li>
+</ul>
+<hr />
+<p><em>Sources and working brief on file in this repo. Reply with
+questions or topic requests.</em></p>
+</body>
+</html>
